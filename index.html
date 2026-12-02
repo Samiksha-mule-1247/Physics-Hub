@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09091b">
+  <title>Physics Hub | Class XII</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome"><span class="brand-mark">Φ</span> PHYSICS <b>HUB</b></a>
+    <div class="top-meta">STD XII <i></i> MAHARASHTRA HSC</div>
+    <button class="icon-btn" id="topHome" aria-label="Home">⌂</button>
+  </header>
+
+  <main id="app">
+    <!-- Dashboard 1: Creator / Welcome -->
+    <section class="screen active" id="welcomeScreen">
+      <div class="welcome-grid">
+        <div class="welcome-copy">
+          <div class="eyebrow"><span class="pulse"></span> AN INTERACTIVE PHYSICS LEARNING PROJECT</div>
+          <h1>Explore the<br><span class="gradient-text">Physics Universe.</span></h1>
+          <p class="lead">A digital learning space designed to make Class XII Physics easier to explore, understand and revise.</p>
+          <div class="creator-card">
+            <div class="creator-avatar">Φ</div>
+            <div><small>WEBSITE CREATED BY</small><h2 id="creatorName"> samiksha mule</h2><p id="creatorInfo">Class XII Student · Your College</p></div>
+          </div>
+          <button class="primary-btn" id="enterBtn">Enter Physics Hub <span>→</span></button>
+          <p class="micro-note">Learn with curiosity. Understand with clarity.</p>
+        </div>
+        <div class="orbit-stage" aria-label="Animated physics illustration">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="core"><span>Φ</span><small>PHYSICS</small></div>
+          <span class="orbit-dot dot-a">⚛</span><span class="orbit-dot dot-b">λ</span><span class="orbit-dot dot-c">∑</span>
+          <div class="orbit-caption">MOTION · ENERGY · MATTER</div>
+        </div>
+      </div>
+      <div class="welcome-bottom">
+        <div><b>16</b><span>Board chapters</span></div><div><b>03</b><span>Learning dashboards</span></div><div><b>01</b><span>Connected study space</span></div>
+      </div>
+    </section>
+
+    <!-- Dashboard 2: Chapter selection -->
+    <section class="screen" id="libraryScreen">
+      <div class="section-head">
+        <div><div class="eyebrow">DASHBOARD 02 · LEARNING CENTRE</div><h1>Choose your <span class="gradient-text">chapter.</span></h1><p class="lead">Explore all 16 chapters from the Maharashtra State Board Std. XII Physics course.</p></div>
+        <div class="course-chip">CLASS XII <b>·</b> HSC</div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="chapterSearch" type="search" placeholder="Search chapters or topics..."></label>
+        <div class="filter-label">16 CHAPTERS <span>·</span> ONE LEARNING SPACE</div>
+      </div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+      <div class="library-footer"><span>PHYSICS HUB · LEARNING CENTRE</span><button class="text-btn" id="backWelcome">← Back to introduction</button></div>
+    </section>
+
+    <!-- Dashboard 3: Chapter learning -->
+    <section class="screen" id="chapterScreen">
+      <div class="chapter-topline">
+        <button class="back-btn" id="backLibrary">← All chapters</button>
+        <span class="eyebrow" id="chapterEyebrow">CHAPTER 01</span>
+      </div>
+      <section class="chapter-hero">
+        <div class="chapter-hero-copy"><div class="eyebrow">PHYSICS HUB / CLASS XII</div><h1 id="chapterTitle">Rotational Dynamics</h1><p id="chapterIntro"></p><div class="chapter-pills"><span>BOARD-ALIGNED</span><span>TOPIC-WISE LEARNING</span><span>REVISION SPACE</span></div></div>
+        <div class="chapter-symbol" id="chapterSymbol">↻</div>
+      </section>
+      <div class="chapter-layout">
+        <aside class="chapter-sidebar">
+          <div class="side-title">CHAPTER CONTENT</div>
+          <div id="topicNav" class="topic-nav"></div>
+          <div class="progress-card"><div class="progress-head"><span>TOPICS VISITED</span><b id="progressText">0%</b></div><div class="progress-track"><i id="progressBar"></i></div><small>Your progress is saved on this device.</small></div>
+        </aside>
+        <section class="learning-area">
+          <div class="learning-heading"><div><div class="eyebrow" id="topicEyebrow">CHAPTER OVERVIEW</div><h2 id="topicTitle">Start learning</h2></div><span class="lesson-tag">STUDY MODE</span></div>
+          <div id="lessonContent"></div>
+        </section>
+      </div>
+      <div class="library-footer"><span>PHYSICS HUB · STUDY · PRACTISE · REVISE</span><button class="text-btn" id="nextChapter">Next chapter →</button></div>
+    </section>
+  </main>
+  <footer class="global-footer">A STUDENT-CREATED LEARNING PROJECT <span>✦</span> MAHARASHTRA HSC PHYSICS</footer>
+  <script src="script.js"></script>
+</body>
+</html>
